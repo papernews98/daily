@@ -5,7 +5,7 @@
   <id>https://papernews98.github.io/daily/</id>
   <link rel="self" type="application/atom+xml" href="https://papernews98.github.io/daily/feed.xml" />
   <link rel="alternate" type="text/html" href="https://papernews98.github.io/daily/" />
-  <updated>2026-12-10T03:46:11Z</updated>
+  <updated>2026-12-10T03:47:15Z</updated>
   <author>
     <name>papernews98</name>
   </author>
@@ -13,7 +13,7 @@
     <title>Today in 3 — 10 Dec</title>
     <id>https://papernews98.github.io/daily/#2026-12-10-top3</id>
     <link rel="alternate" type="text/html" href="https://papernews98.github.io/daily/2026-12-10-top3.html" />
-    <updated>2026-12-10T03:46:11Z</updated>
+    <updated>2026-12-10T03:47:15Z</updated>
     <summary>Node.js ships fixes for 17 CVEs across all LTS lines · Python 3.15.3 and 3.14.11 patch a dozen-plus CVEs · Amazon Ads MCP server adopts stateless MCP 2026-07-28</summary>
     <content type="html">&lt;h1&gt;Today in 3&lt;/h1&gt;
 &lt;ul&gt;
@@ -26,7 +26,7 @@
     <title>Ad tech — 10 Dec</title>
     <id>https://papernews98.github.io/daily/#2026-12-10-adtech</id>
     <link rel="alternate" type="text/html" href="https://papernews98.github.io/daily/2026-12-10-adtech.html" />
-    <updated>2026-12-10T03:46:10Z</updated>
+    <updated>2026-12-10T03:47:14Z</updated>
     <summary>Amazon's ad APIs move toward agents and v1 endpoints, Google sets a hard SOAP sunset for Ad Manager, and Nielsen breaks up.</summary>
     <content type="html">&lt;h1&gt;Ad tech&lt;/h1&gt;
 &lt;p class="tldr"&gt;&lt;em&gt;Amazon's ad APIs move toward agents and v1 endpoints, Google sets a hard SOAP sunset for Ad Manager, and Nielsen breaks up.&lt;/em&gt;&lt;/p&gt;
@@ -42,7 +42,7 @@
     <title>Agents &amp; AI dev tools — 10 Dec</title>
     <id>https://papernews98.github.io/daily/#2026-12-10-agents</id>
     <link rel="alternate" type="text/html" href="https://papernews98.github.io/daily/2026-12-10-agents.html" />
-    <updated>2026-12-10T03:46:09Z</updated>
+    <updated>2026-12-10T03:47:13Z</updated>
     <summary>An MCP prompt-injection CVE is a reminder to treat tool output as untrusted; Google opens its business agent to rival models.</summary>
     <content type="html">&lt;h1&gt;Agents &amp;amp; AI dev tools&lt;/h1&gt;
 &lt;p class="tldr"&gt;&lt;em&gt;An MCP prompt-injection CVE is a reminder to treat tool output as untrusted; Google opens its business agent to rival models.&lt;/em&gt;&lt;/p&gt;
@@ -59,7 +59,7 @@
     <title>Releases &amp; security — 10 Dec</title>
     <id>https://papernews98.github.io/daily/#2026-12-10-releases</id>
     <link rel="alternate" type="text/html" href="https://papernews98.github.io/daily/2026-12-10-releases.html" />
-    <updated>2026-12-10T03:46:08Z</updated>
+    <updated>2026-12-10T03:47:12Z</updated>
     <summary>Patch Node and CPython today; Scala tooling and TypeScript have routine releases.</summary>
     <content type="html">&lt;h1&gt;Releases &amp;amp; security&lt;/h1&gt;
 &lt;p class="tldr"&gt;&lt;em&gt;Patch Node and CPython today; Scala tooling and TypeScript have routine releases.&lt;/em&gt;&lt;/p&gt;
@@ -75,7 +75,7 @@
     <title>Engineering blogs — 10 Dec</title>
     <id>https://papernews98.github.io/daily/#2026-12-10-eng-blogs</id>
     <link rel="alternate" type="text/html" href="https://papernews98.github.io/daily/2026-12-10-eng-blogs.html" />
-    <updated>2026-12-10T03:46:07Z</updated>
+    <updated>2026-12-10T03:47:11Z</updated>
     <summary>Spark closes the streaming latency gap with Flink; AWS posts on managed Kafka consumers and Graviton Redshift.</summary>
     <content type="html">&lt;h1&gt;Engineering blogs&lt;/h1&gt;
 &lt;p class="tldr"&gt;&lt;em&gt;Spark closes the streaming latency gap with Flink; AWS posts on managed Kafka consumers and Graviton Redshift.&lt;/em&gt;&lt;/p&gt;
@@ -91,7 +91,7 @@
     <title>Big AI &amp; tech headlines — 10 Dec</title>
     <id>https://papernews98.github.io/daily/#2026-12-10-headlines</id>
     <link rel="alternate" type="text/html" href="https://papernews98.github.io/daily/2026-12-10-headlines.html" />
-    <updated>2026-12-10T03:46:06Z</updated>
+    <updated>2026-12-10T03:47:10Z</updated>
     <summary>Nvidia's export-control troubles deepen; the EU brings cloud under the DMA.</summary>
     <content type="html">&lt;h1&gt;Big AI &amp;amp; tech headlines&lt;/h1&gt;
 &lt;p class="tldr"&gt;&lt;em&gt;Nvidia's export-control troubles deepen; the EU brings cloud under the DMA.&lt;/em&gt;&lt;/p&gt;
