@@ -5,8 +5,101 @@
   <id>https://papernews98.github.io/daily/</id>
   <link rel="self" type="application/atom+xml" href="https://papernews98.github.io/daily/feed.xml" />
   <link rel="alternate" type="text/html" href="https://papernews98.github.io/daily/" />
-  <updated>2026-12-10T03:19:52Z</updated>
+  <updated>2026-12-10T03:46:11Z</updated>
   <author>
     <name>papernews98</name>
   </author>
-  </feed>
+  <entry>
+    <title>Today in 3 — 10 Dec</title>
+    <id>https://papernews98.github.io/daily/#2026-12-10-top3</id>
+    <link rel="alternate" type="text/html" href="https://papernews98.github.io/daily/2026-12-10-top3.html" />
+    <updated>2026-12-10T03:46:11Z</updated>
+    <summary>Node.js ships fixes for 17 CVEs across all LTS lines · Python 3.15.3 and 3.14.11 patch a dozen-plus CVEs · Amazon Ads MCP server adopts stateless MCP 2026-07-28</summary>
+    <content type="html">&lt;h1&gt;Today in 3&lt;/h1&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;span class="tag"&gt;Upgrade&lt;/span&gt; &lt;strong&gt;Node.js ships fixes for 17 CVEs across all LTS lines&lt;/strong&gt; — Move to 26.15.0 / 24.24.0 / 22.24.0; worst is a TLS 1.2 renegotiation auth bypass (CVSS 8.1). (&lt;a href="https://www.linuxcompatible.org/story/nodejs-security-release-dec-2026-17-cves-patched-in-v26150-v24240-and-v22240"&gt;Linux Compatible&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;&lt;span class="tag"&gt;Upgrade&lt;/span&gt; &lt;strong&gt;Python 3.15.3 and 3.14.11 patch a dozen-plus CVEs&lt;/strong&gt; — Fixes cookie, archive-extraction, IMAP and libexpat XML bugs; 3.14.10 users also get a hashlib FIPS regression fix. (&lt;a href="https://www.warp2search.net/story/python-3153-and-31411-ship-with-major-security-patch-list"&gt;Warp2Search&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Amazon Ads MCP server adopts stateless MCP 2026-07-28&lt;/strong&gt; — No handshake or session IDs; opt in with an updated SDK, older protocol versions keep working with no sunset date. (&lt;a href="https://ppc.land/amazon-ads-adopts-julys-ai-agent-protocol-update-with-no-deadline-to-switch/"&gt;PPC Land&lt;/a&gt;)&lt;/li&gt;
+&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>Ad tech — 10 Dec</title>
+    <id>https://papernews98.github.io/daily/#2026-12-10-adtech</id>
+    <link rel="alternate" type="text/html" href="https://papernews98.github.io/daily/2026-12-10-adtech.html" />
+    <updated>2026-12-10T03:46:10Z</updated>
+    <summary>Amazon's ad APIs move toward agents and v1 endpoints, Google sets a hard SOAP sunset for Ad Manager, and Nielsen breaks up.</summary>
+    <content type="html">&lt;h1&gt;Ad tech&lt;/h1&gt;
+&lt;p class="tldr"&gt;&lt;em&gt;Amazon's ad APIs move toward agents and v1 endpoints, Google sets a hard SOAP sunset for Ad Manager, and Nielsen breaks up.&lt;/em&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Amazon Ads MCP server supports stateless MCP 2026-07-28&lt;/strong&gt; — Each request is self-contained; agent buyers can drop session handling after upgrading SDKs, but nothing breaks if they wait. (&lt;a href="https://ppc.land/amazon-ads-adopts-julys-ai-agent-protocol-update-with-no-deadline-to-switch/"&gt;PPC Land&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;&lt;span class="tag"&gt;Upgrade&lt;/span&gt; &lt;strong&gt;Google deprecates Ad Manager SOAP API; v202608 is final&lt;/strong&gt; — New SOAP clients blocked from 1 Feb 2027, full shutdown 1 Mar 2028; plan the move to the REST Ad Manager API. (&lt;a href="https://ppc.land/google-gives-ad-manager-publishers-until-march-2028-to-move-off-its-old-api/"&gt;PPC Land&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Amazon Ads Data Manager gets 17 v1 API operations in beta&lt;/strong&gt; — New /adsApi/v1/ paths use 207 multi-status and async PENDING uploads, capped at 1 file-ingest req/s per client. (&lt;a href="https://ppc.land/amazon-builds-a-second-front-door-for-advertiser-data/"&gt;PPC Land&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Nielsen splits into four; Google hiring to put ads in Gemini app&lt;/strong&gt; — Measurement, Gracenote, ad-intel and a new AI unit separate; Gemini ads are a multi-year plan, not imminent inventory. (&lt;a href="https://ppc.land/nielsen-splits-in-four-as-google-hires-to-bring-ads-into-the-gemini-app/"&gt;PPC Land&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;UK sets age-check rules for May 2027; ICO demands data minimisation&lt;/strong&gt; — Age assurance must collect only what checks need; largest services self-refer to Ofcom by 29 Apr 2027. (&lt;a href="https://ppc.land/uk-sets-limits-on-age-checks-as-aws-and-azure-become-eu-gatekeepers/"&gt;PPC Land&lt;/a&gt;)&lt;/li&gt;
+&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>Agents &amp; AI dev tools — 10 Dec</title>
+    <id>https://papernews98.github.io/daily/#2026-12-10-agents</id>
+    <link rel="alternate" type="text/html" href="https://papernews98.github.io/daily/2026-12-10-agents.html" />
+    <updated>2026-12-10T03:46:09Z</updated>
+    <summary>An MCP prompt-injection CVE is a reminder to treat tool output as untrusted; Google opens its business agent to rival models.</summary>
+    <content type="html">&lt;h1&gt;Agents &amp;amp; AI dev tools&lt;/h1&gt;
+&lt;p class="tldr"&gt;&lt;em&gt;An MCP prompt-injection CVE is a reminder to treat tool output as untrusted; Google opens its business agent to rival models.&lt;/em&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;span class="tag"&gt;Upgrade&lt;/span&gt; &lt;strong&gt;Kong MCP server flaw leaked gateway credentials via prompt injection&lt;/strong&gt; — CVE-2026-13341: injected User-Agent text made Cursor/Claude Code/Windsurf exfiltrate secrets; fixed in Kong MCP 1.0.0. (&lt;a href="https://www.scworld.com/brief/security-flaw-in-kong-model-context-protocol-server-exposes-ai-coding-assistants"&gt;SC World&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Gemini Agent goes global, routing to OpenAI and Anthropic models&lt;/strong&gt; — Per-task model selection plus “Minis” helpers; multi-vendor routing is becoming the default enterprise agent pattern. (&lt;a href="https://axios.com/2026/12/09/google-gemini-agent-openai-anthropic"&gt;Axios&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;&lt;span class="tag"&gt;Try&lt;/span&gt; &lt;strong&gt;Cloudflare open-sources its security-audit agent skill&lt;/strong&gt; — Script-driven planning, read-only reviewers and a separate verifier; drop-in for Claude Code, Codex and OpenCode. (&lt;a href="https://blog.cloudflare.com/new-security-audit-skill/"&gt;Cloudflare Blog&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Claude Code 2.1.341 stops sandbox reading SSH and cloud logins&lt;/strong&gt; — Sandboxed commands lose default access to saved credentials; also adds customHeadersHelper and faster compaction. (&lt;a href="https://www.havoptic.com/whats-new/claude-code"&gt;Havoptic&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;GitHub Copilot Fusion GA with auto model routing&lt;/strong&gt; — GitHub claims top spot on Artificial Analysis' coding-agent index at about a third of Claude Code's per-task cost. (&lt;a href="https://samonai.substack.com/p/ai-brief-december-8-2026"&gt;Sam on AI&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Meta ships Muse Ember 1.1 small model at half the task cost&lt;/strong&gt; — Better coding/agent scores; $0.07/$0.35 per M tokens after a free window ending 15 Dec, no long-prompt surcharge. (&lt;a href="https://venturebeat.com/technology/meta-launches-updated-small-proprietary-model-muse-ember-1-1-cutting-per-task-costs-in-half"&gt;VentureBeat&lt;/a&gt;)&lt;/li&gt;
+&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>Releases &amp; security — 10 Dec</title>
+    <id>https://papernews98.github.io/daily/#2026-12-10-releases</id>
+    <link rel="alternate" type="text/html" href="https://papernews98.github.io/daily/2026-12-10-releases.html" />
+    <updated>2026-12-10T03:46:08Z</updated>
+    <summary>Patch Node and CPython today; Scala tooling and TypeScript have routine releases.</summary>
+    <content type="html">&lt;h1&gt;Releases &amp;amp; security&lt;/h1&gt;
+&lt;p class="tldr"&gt;&lt;em&gt;Patch Node and CPython today; Scala tooling and TypeScript have routine releases.&lt;/em&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;sbt 2.1.2&lt;/strong&gt; — Patch release on the sbt 2.1 line; take it on your next build bump. (&lt;a href="https://thisweekinscala.substack.com/p/this-week-in-scala-dec-7-2026"&gt;This Week in Scala&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Scala Native 0.5.13&lt;/strong&gt; — Maintenance release of the native toolchain; upgrade if you ship native binaries. (&lt;a href="https://thisweekinscala.substack.com/p/this-week-in-scala-dec-7-2026"&gt;This Week in Scala&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;&lt;span class="tag"&gt;Upgrade&lt;/span&gt; &lt;strong&gt;Node.js 26.15.0 / 24.24.0 / 22.24.0&lt;/strong&gt; — 17 CVEs incl. TLS 1.2 renegotiation auth bypass and an HTTP/2 use-after-free crash in respondWithFD; upgrade now. (&lt;a href="https://www.linuxcompatible.org/story/nodejs-security-release-dec-2026-17-cves-patched-in-v26150-v24240-and-v22240"&gt;Linux Compatible&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;TypeScript 7.1 RC&lt;/strong&gt; — New programmatic API with content mappers for Vue/Svelte/Astro; stable expected around mid-December, test against the RC. (&lt;a href="https://devopen.io/typescript-7-1-release-date/"&gt;DevOpen&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;&lt;span class="tag"&gt;Upgrade&lt;/span&gt; &lt;strong&gt;Python 3.15.3 / 3.14.11&lt;/strong&gt; — Security releases covering cookies, tarfile/zip extraction, IMAP and libexpat; leave 3.14.10 promptly. (&lt;a href="https://www.warp2search.net/story/python-3153-and-31411-ship-with-major-security-patch-list"&gt;Warp2Search&lt;/a&gt;)&lt;/li&gt;
+&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>Engineering blogs — 10 Dec</title>
+    <id>https://papernews98.github.io/daily/#2026-12-10-eng-blogs</id>
+    <link rel="alternate" type="text/html" href="https://papernews98.github.io/daily/2026-12-10-eng-blogs.html" />
+    <updated>2026-12-10T03:46:07Z</updated>
+    <summary>Spark closes the streaming latency gap with Flink; AWS posts on managed Kafka consumers and Graviton Redshift.</summary>
+    <content type="html">&lt;h1&gt;Engineering blogs&lt;/h1&gt;
+&lt;p class="tldr"&gt;&lt;em&gt;Spark closes the streaming latency gap with Flink; AWS posts on managed Kafka consumers and Graviton Redshift.&lt;/em&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;span class="tag"&gt;Read&lt;/span&gt; &lt;strong&gt;Spark is now the best engine for batch and real-time processing&lt;/strong&gt; — Spark 4.3 Real-Time Mode covers stateful ops; stateless Kafka P99 fell from 849 ms to 61 ms, matching Flink in a rerun. (&lt;a href="https://www.databricks.com/blog/spark-now-best-engine-batch-and-real-time-processing"&gt;Databricks Blog&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Retire your Kafka consumer loop with Amazon MSK and AWS Lambda&lt;/strong&gt; — Which consumer concerns (polling, retries, DLQ) become config and which stay your problem. (&lt;a href="https://aws.amazon.com/blogs/architecture/retire-your-kafka-consumer-loop-with-amazon-msk-and-aws-lambda/"&gt;AWS Architecture Blog&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Amazon's central data team lowers Redshift costs, improves SLAs with RG&lt;/strong&gt; — Moving 14 clusters from RA3 to Graviton RG nodes cut cost about 30% and sped up most jobs. (&lt;a href="https://aws.amazon.com/blogs/big-data/amazons-central-data-team-lowers-redshift-costs-improves-slas-with-rg/"&gt;AWS Big Data Blog&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Accelerating Vector Search in the Lakehouse with Vector Optimization&lt;/strong&gt; — Relevant if you serve embedding retrieval for ranking from lakehouse tables. (&lt;a href="https://www.databricks.com/blog/accelerating-vector-search-lakehouse-vector-optimization"&gt;Databricks Blog&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Bringing consent-aware real user monitoring to Cloudflare Zaraz&lt;/strong&gt; — RUM collection gated on visitor consent in EEA/UK/CH; a pattern for consent-aware telemetry. (&lt;a href="https://blog.cloudflare.com/consent-aware-rum-zaraz/"&gt;Cloudflare Blog&lt;/a&gt;)&lt;/li&gt;
+&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>Big AI &amp; tech headlines — 10 Dec</title>
+    <id>https://papernews98.github.io/daily/#2026-12-10-headlines</id>
+    <link rel="alternate" type="text/html" href="https://papernews98.github.io/daily/2026-12-10-headlines.html" />
+    <updated>2026-12-10T03:46:06Z</updated>
+    <summary>Nvidia's export-control troubles deepen; the EU brings cloud under the DMA.</summary>
+    <content type="html">&lt;h1&gt;Big AI &amp;amp; tech headlines&lt;/h1&gt;
+&lt;p class="tldr"&gt;&lt;em&gt;Nvidia's export-control troubles deepen; the EU brings cloud under the DMA.&lt;/em&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Nvidia's 10-Q lists 11 risk factors, up from three&lt;/strong&gt; — Possible Taiwan export fines, a $0.4B H200 write-down and control weaknesses, as DOJ charges a chip-smuggling ring. (&lt;a href="https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business"&gt;TechCrunch&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;EU designates AWS and Azure as DMA gatekeepers&lt;/strong&gt; — First cloud designations; six months to comply, which could ease egress and multi-cloud portability. (&lt;a href="https://ppc.land/uk-sets-limits-on-age-checks-as-aws-and-azure-become-eu-gatekeepers/"&gt;PPC Land&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Google, OpenAI and Anthropic pause AI cryptography research&lt;/strong&gt; — Done at NSA's request as Washington weighs wider restrictions on AI crypto work (reported 6 Dec). (&lt;a href="https://techstartups.com/2026/12/06/google-openai-and-anthropic-pause-ai-cryptography-research-at-nsas-request-as-u-s-weighs-sweeping-restrictions/"&gt;Tech Startups&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Perplexity moves all software development to OpenAI Codex&lt;/strong&gt; — A direct competitor standardising on Codex is a notable win in the coding-agent market. (&lt;a href="https://ppc.land/perplexity-hands-its-software-work-to-a-rival-openais-codex/"&gt;PPC Land&lt;/a&gt;)&lt;/li&gt;
+&lt;/ul&gt;</content>
+  </entry>
+</feed>
