@@ -1,17 +1,99 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Daily</title>
   <subtitle>Morning digest</subtitle>
   <id>https://papernews98.github.io/daily/</id>
-  <link rel="self" type="application/atom+xml" href="https://papernews98.github.io/daily/feed.xml"/>
-  <link rel="alternate" type="text/html" href="https://papernews98.github.io/daily/"/>
-  <updated>2026-12-10T00:00:00Z</updated>
-  <author><name>papernews98</name></author>
+  <link rel="self" type="application/atom+xml" href="https://papernews98.github.io/daily/feed.xml" />
+  <link rel="alternate" type="text/html" href="https://papernews98.github.io/daily/" />
+  <updated>2026-12-10T03:18:57Z</updated>
+  <author>
+    <name>papernews98</name>
+  </author>
   <entry>
-    <title>Feed is set up</title>
-    <id>https://papernews98.github.io/daily/#setup-2026-12-10</id>
-    <link rel="alternate" type="text/html" href="https://papernews98.github.io/daily/"/>
-    <updated>2026-12-10T00:00:00Z</updated>
-    <content type="html">&lt;p&gt;Your morning digest will appear here each day.&lt;/p&gt;</content>
+    <title>Morning digest — Thursday, 10 Dec 2026</title>
+    <id>https://papernews98.github.io/daily/#2026-12-10</id>
+    <link rel="alternate" type="text/html" href="https://papernews98.github.io/daily/" />
+    <updated>2026-12-10T03:18:57Z</updated>
+    <content type="html">&lt;h3&gt;1. DSP &amp;amp; programmatic&lt;/h3&gt;
+&lt;p&gt;&lt;em&gt;Amazon and Google are both moving to stricter impression counting, so expect reported volumes to drop early next year.&lt;/em&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Amazon Ads switches retail-site display, video and audio impressions to "on screen" counting on Jan 1; it expects reported impressions on that inventory to fall about 63% on average. Viewable impressions stay as they are.&lt;/li&gt;
+&lt;li&gt;Google Ad Manager and AdSense move display from count-on-download to begin-to-render on Feb 17, which brings them in line with the 2017 MRC standard. CPMs will rise on paper and cross-platform comparisons get messier.&lt;/li&gt;
+&lt;li&gt;A CIRP survey reported by Bloomberg found that among Amazon shoppers who use AI assistants, 51% use ChatGPT, 45% Gemini and only 25% Alexa for Shopping. Amazon keeps blocking rival shopping agents while it buys ads on ChatGPT.&lt;/li&gt;
+&lt;li&gt;Google's Nick Fox says Google is "reinventing" Search ads for AI answers, but gave no details on formats yet.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;2. Agentic ad buying&lt;/h3&gt;
+&lt;p&gt;&lt;em&gt;The protocol work is moving past programmatic into TV and print, and ChatGPT ads can now open agent chats. Quiet in the last 24h, so this covers the last week.&lt;/em&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;AdCP 3.3 (Dec 3, from AgenticAdvertising.org) lets agents book scheduled and offline media (TV spots, print, OOH, podcasts, creator posts) in the same buy as programmatic. It adds 5 tools for 83 in total, human-gated bookings with expected confirmation times, and channel-native delivery reports where missing data counts as "not measured" rather than zero. It's the last planned 3.x release; changes to commercial terms move to 4.0.&lt;/li&gt;
+&lt;li&gt;ChatGPT Ads added "Start chat"-style CTA buttons that open an agentic conversation with the advertiser.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;3. Identity, privacy &amp;amp; regulation&lt;/h3&gt;
+&lt;p&gt;&lt;em&gt;The EU General Court sided with regulators against Meta's behavioural ads, which makes consent the only realistic legal basis.&lt;/em&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;On Dec 9 the General Court fully rejected Meta's challenge to the EDPB's EEA-wide urgent ban on using contract or "legitimate interests" as the legal basis for behavioural ads. Meta may appeal on points of law. Consent-chain ad tech (including Google's) faces the same test.&lt;/li&gt;
+&lt;li&gt;The EU ordered Amazon's and Microsoft's cloud businesses to comply with DMA gatekeeper rules (Reuters, Dec 8).&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;4. Building AI agents&lt;/h3&gt;
+&lt;p&gt;&lt;em&gt;Patch the MCP reference servers, git in particular.&lt;/em&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;MCP reference servers v2.7.0 (Dec 5) fixes 32 advisories, 5 of them critical and all in mcp-server-git: a repo's own git config (gpg.program, filter drivers, core.worktree) could run programs on the host. Upgrade to mcp-server-git 2026.12.5, server-filesystem 2.4.2 and the matching fetch and memory releases.&lt;/li&gt;
+&lt;li&gt;OpenAI Agents SDK (Python) is in its 1.0 alpha run (alpha.5 on Dec 7). Google ADK 2.16 and LangGraph CLI 0.5.0 also shipped this week.&lt;/li&gt;
+&lt;li&gt;Meta's Muse Ember 1.1 scores 5 points higher on the Artificial Analysis index at about 43% lower cost per task, but its hallucination rate rose from 17.4% to 24.2%. Weigh that before using it for tool-calling.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;5. AI coding &amp;amp; dev tools&lt;/h3&gt;
+&lt;p&gt;&lt;em&gt;Cursor is making cloud agents team-steerable, and Claude Code shipped mostly usability and enterprise changes.&lt;/em&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Cursor 2026.12.07 adds multiplayer Cloud Agents. Teammates can mention @Build in Slack, Teams, Linear, GitHub or Jira to steer a running agent. Agents run under team service accounts, and work is attributed to each user.&lt;/li&gt;
+&lt;li&gt;Claude Code 2.1.334–2.1.340 adds &lt;code&gt;claude mcp add --web&lt;/code&gt; (registers a remote MCP server as a claude.ai connector), &lt;code&gt;/plugin install&lt;/code&gt; from a git URL, &lt;code&gt;/code-review&lt;/code&gt; that respects parent REVIEW.md files, and centrally managed hooks. Fixes include git hangs and CRLF/LF corruption in Edit.&lt;/li&gt;
+&lt;li&gt;In an Anthropic RCT with about 960 social scientists, free Claude Code access led to 14% more empirical projects started, but no significant rise in papers.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;6. Scala, FP &amp;amp; JVM&lt;/h3&gt;
+&lt;p&gt;&lt;em&gt;Only maintenance releases this week.&lt;/em&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;sbt 2.1.2, Scala Native 0.5.13, ox 1.1.2 and Chimney 2.1.2 are out. VirtusLab has a post on verifying structured concurrency with Scala's type system.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;7. TypeScript &amp;amp; JS runtimes&lt;/h3&gt;
+&lt;p&gt;&lt;em&gt;Node has a security release: upgrade.&lt;/em&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Node 26.15.0, 24.24.0 and 22.24.0 (Dec 9) fix 17 CVEs. The worst: a TLS 1.2 renegotiation bug that can swap in an untrusted cert while &lt;code&gt;socket.authorized&lt;/code&gt; stays true (CVSS 8.1), an HTTP/2 use-after-free crash via &lt;code&gt;respondWithFD()&lt;/code&gt;, and an encrypted-PEM stdin read that blocks the event loop.&lt;/li&gt;
+&lt;li&gt;No major new npm supply-chain incident was confirmed by reputable sources in the last 24h.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;8. Python&lt;/h3&gt;
+&lt;p&gt;&lt;em&gt;Routine maintenance releases.&lt;/em&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Python 3.15.3 (about 423 fixes) and 3.14.11 (about 362 fixes) shipped Dec 8. The post lists no security fixes. The Windows installer is being replaced by the new install manager.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;9. Big AI &amp;amp; tech headlines&lt;/h3&gt;
+&lt;p&gt;&lt;em&gt;Nvidia's late 10-Q shows large off-balance-sheet AI exposure, and frontier labs are restricting cryptanalysis work.&lt;/em&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Nvidia's delayed filing puts its maximum partner-guarantee exposure at $118B, about $105B of it tied to an SB Energy Ohio campus leased to an OpenAI affiliate. It also reports four material weaknesses in internal controls and multiple federal probes. Separately, DOJ charged a Megaspeed executive over about $2.5B in diverted Nvidia servers.&lt;/li&gt;
+&lt;li&gt;Anthropic barred use of Claude to break real-world cryptography or develop new cryptanalysis methods (Dec 8). This followed a joint statement with OpenAI that both had found weaknesses in some math problems used in encryption, which they said aren't an immediate threat.&lt;/li&gt;
+&lt;li&gt;Google launched Nano Banana 3 globally (layered output with editable text, $0.034 per 1K image). The NYT sued SpaceX's AI unit (Grok) for copyright infringement.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Sources&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://digiday.com/media-buying/ad-tech-briefing-how-amazon-and-google-will-rewrite-the-rules-of-ad-impression-counting-in-2027/"&gt;Digiday: Amazon &amp;amp; Google impression counting&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.adexchanger.com/daily-news-roundup/wednesday-09122026/"&gt;AdExchanger daily roundup, Dec 9&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.bloomberg.com/news/articles/2026-12-08/amazon-shoppers-bypass-alexa-ai-in-favor-of-chatgpt-gemini"&gt;Bloomberg: Amazon shoppers bypass Alexa AI&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://ppc.land/adcp-3-3-lets-ai-agents-buy-tv-spots-and-print-alongside-programmatic/"&gt;PPC Land: AdCP 3.3&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.seroundtable.com/openai-chatgpt-ads-enable-agent-chats-42703.html"&gt;SER: ChatGPT Ads agent chats&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://techweez.com/2026/12/09/meta-loses-eu-court-targeted-ads-google/"&gt;Techweez: Meta loses EU court fight&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reuters.com/world/amazon-microsoft-ordered-comply-with-eus-big-tech-gatekeeper-rules-2026-12-08/"&gt;Reuters: Amazon, Microsoft DMA order&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/modelcontextprotocol/servers/releases/tag/v2.7.0"&gt;MCP servers v2.7.0 release&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/aevum-labs/aevum/issues/448"&gt;Framework release digest&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://artificialanalysis.ai/articles/muse-ember-1-1"&gt;Artificial Analysis: Muse Ember 1.1&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.havoptic.com/releases/cursor/2026/12/index.md"&gt;Cursor December releases&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.havoptic.com/releases/claude-code/2026/12/index.md"&gt;Claude Code December releases&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.anthropic.com/research/social-science-rct"&gt;Anthropic: social science RCT&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://thisweekinscala.substack.com/p/this-week-in-scala-dec-7-2026"&gt;This Week in Scala, Dec 7&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://linuxcompatible.org/story/nodejs-security-release-dec-2026-17-cves-patched-in-v26150-v24240-and-v22240"&gt;Node.js Dec 2026 security release&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://blog.python.org/2026/12/python-3153-31411/"&gt;Python 3.15.3 and 3.14.11&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://kfgo.com/2026/12/09/takeaways-from-nvidias-delayed-quarterly-filing-and-ceo-pay-cut/"&gt;Reuters via KFGO: Nvidia filing takeaways&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://reuters.com/technology/three-people-charged-with-conspiring-divert-nvidia-technology-china-justice-2026-12-08"&gt;Reuters: Nvidia chip diversion charges&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pbs.org/newshour/nation/anthropic-restricts-claudes-cryptography-work-as-concerns-mount-over-ais-rapid-development"&gt;PBS: Anthropic restricts cryptography work&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers"&gt;Ars Technica: Nano Banana 3&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.nytimes.com/2026/12/08/business/media/spacex-ai-new-york-times.html"&gt;NYT: Times sues SpaceX AI&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content>
   </entry>
 </feed>
