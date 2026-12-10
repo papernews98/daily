@@ -18,13 +18,12 @@ a{color:#0b57d0}
 <article>
 <p class="date">Daily · 10 Dec 2026 · <a href="feed.xml">feed</a></p>
 <h1>Engineering blogs</h1>
-<p class="tldr"><em>Spark closes the streaming latency gap with Flink; AWS posts on managed Kafka consumers and Graviton Redshift.</em></p>
+<p class="tldr"><em>Meta dominates with ads-serving agents and RAG-style user history; AWS on what Lambda really takes off your Kafka consumers.</em></p>
 <ul>
-<li><span class="tag">Read</span> <strong>Spark is now the best engine for batch and real-time processing</strong> — Spark 4.3 Real-Time Mode covers stateful ops; stateless Kafka P99 fell from 849 ms to 61 ms, matching Flink in a rerun. (<a href="https://www.databricks.com/blog/spark-now-best-engine-batch-and-real-time-processing">Databricks Blog</a>)</li>
-<li><strong>Retire your Kafka consumer loop with Amazon MSK and AWS Lambda</strong> — Which consumer concerns (polling, retries, DLQ) become config and which stay your problem. (<a href="https://aws.amazon.com/blogs/architecture/retire-your-kafka-consumer-loop-with-amazon-msk-and-aws-lambda/">AWS Architecture Blog</a>)</li>
-<li><strong>Amazon's central data team lowers Redshift costs, improves SLAs with RG</strong> — Moving 14 clusters from RA3 to Graviton RG nodes cut cost about 30% and sped up most jobs. (<a href="https://aws.amazon.com/blogs/big-data/amazons-central-data-team-lowers-redshift-costs-improves-slas-with-rg/">AWS Big Data Blog</a>)</li>
-<li><strong>Accelerating Vector Search in the Lakehouse with Vector Optimization</strong> — Relevant if you serve embedding retrieval for ranking from lakehouse tables. (<a href="https://www.databricks.com/blog/accelerating-vector-search-lakehouse-vector-optimization">Databricks Blog</a>)</li>
-<li><strong>Bringing consent-aware real user monitoring to Cloudflare Zaraz</strong> — RUM collection gated on visitor consent in EEA/UK/CH; a pattern for consent-aware telemetry. (<a href="https://blog.cloudflare.com/consent-aware-rum-zaraz/">Cloudflare Blog</a>)</li>
+<li><span class="tag">Read</span> <strong>From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta</strong> — A ranking model needing 2x compute shipped at its predecessor&#x27;s footprint via batching and faster scale-down; staged validation is next. (<a href="https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/">Meta Engineering</a>)</li>
+<li><span class="tag">Read</span> <strong>Meta Long Memory Search Modeling</strong> — Treats user history as a retrievable corpus with MMR and quantized vector search: +1% CTR, +1.2% CVR at 5-10x less compute (4 Dec). (<a href="https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/">Meta Engineering</a>)</li>
+<li><strong>Retire your Kafka consumer loop with Amazon MSK and AWS Lambda</strong> — Idempotency and ordering stay yours; filters match values not headers, and per-record failures need ReportBatchItemFailures. (<a href="https://aws.amazon.com/blogs/architecture/retire-your-kafka-consumer-loop-with-amazon-msk-and-aws-lambda/">AWS Architecture Blog</a>)</li>
+<li><strong>Meta Is Contributing Velox to the Linux Foundation</strong> — A vendor-neutral Velox Foundation lowers adoption risk for teams building on the execution engine behind Presto/Spark accelerators. (<a href="https://engineering.fb.com/2026/12/07/open-source/meta-is-contributing-velox-to-the-linux-foundation/">Meta Engineering</a>)</li>
 </ul>
 </article>
 </body>

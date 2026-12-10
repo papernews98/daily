@@ -18,13 +18,12 @@ a{color:#0b57d0}
 <article>
 <p class="date">Daily · 10 Dec 2026 · <a href="feed.xml">feed</a></p>
 <h1>Releases &amp; security</h1>
-<p class="tldr"><em>Patch Node and CPython today; Scala tooling and TypeScript have routine releases.</em></p>
+<p class="tldr"><em>Patch Node and CPython today; TypeScript 7.1 is close to stable; no notable Scala/JVM releases in the window.</em></p>
 <ul>
-<li><strong>sbt 2.1.2</strong> — Patch release on the sbt 2.1 line; take it on your next build bump. (<a href="https://thisweekinscala.substack.com/p/this-week-in-scala-dec-7-2026">This Week in Scala</a>)</li>
-<li><strong>Scala Native 0.5.13</strong> — Maintenance release of the native toolchain; upgrade if you ship native binaries. (<a href="https://thisweekinscala.substack.com/p/this-week-in-scala-dec-7-2026">This Week in Scala</a>)</li>
-<li><span class="tag">Upgrade</span> <strong>Node.js 26.15.0 / 24.24.0 / 22.24.0</strong> — 17 CVEs incl. TLS 1.2 renegotiation auth bypass and an HTTP/2 use-after-free crash in respondWithFD; upgrade now. (<a href="https://www.linuxcompatible.org/story/nodejs-security-release-dec-2026-17-cves-patched-in-v26150-v24240-and-v22240">Linux Compatible</a>)</li>
-<li><strong>TypeScript 7.1 RC</strong> — New programmatic API with content mappers for Vue/Svelte/Astro; stable expected around mid-December, test against the RC. (<a href="https://devopen.io/typescript-7-1-release-date/">DevOpen</a>)</li>
-<li><span class="tag">Upgrade</span> <strong>Python 3.15.3 / 3.14.11</strong> — Security releases covering cookies, tarfile/zip extraction, IMAP and libexpat; leave 3.14.10 promptly. (<a href="https://www.warp2search.net/story/python-3153-and-31411-ship-with-major-security-patch-list">Warp2Search</a>)</li>
+<li><span class="tag">Upgrade</span> <strong>Node.js 26.15.0 / 24.24.0 / 22.24.0</strong> — 17 CVEs incl. TLS renegotiation auth bypass and HTTP/2 respondWithFD use-after-free; upgrade and rebuild images now. (<a href="https://www.linuxcompatible.org/story/nodejs-security-release-dec-2026-17-cves-patched-in-v26150-v24240-and-v22240">Linux Compatible</a>)</li>
+<li><strong>TypeScript 7.1 RC</strong> — Import attributes in ambient modules, es2026 target, new API with content mappers; stable due mid-December, test the RC now. (<a href="https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-rc/">TypeScript Blog</a>)</li>
+<li><span class="tag">Upgrade</span> <strong>Python 3.15.3 / 3.14.11</strong> — libexpat 2.11.0 (7 CVEs), cookie and cookiejar fixes, IMAP STARTTLS bypass, Windows tarfile traversal; leave 3.14.10 promptly. (<a href="https://www.linuxcompatible.org/story/python-3153-and-31411-ship-with-major-security-patch-list">Linux Compatible</a>)</li>
+<li><strong>DevGating PyPI malware (8 packages)</strong> — Payload unlocks only when urllib3 is loaded and persists via .pth hooks; grep lockfiles for mailreader, confext, colook, basic-crypt (2 Dec). (<a href="https://linuxsecurity.com/features/devgating-pypi-malware">LinuxSecurity</a>)</li>
 </ul>
 </article>
 </body>
