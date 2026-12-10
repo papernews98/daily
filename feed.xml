@@ -5,7 +5,7 @@
   <id>https://papernews98.github.io/daily/</id>
   <link rel="self" type="application/atom+xml" href="https://papernews98.github.io/daily/feed.xml" />
   <link rel="alternate" type="text/html" href="https://papernews98.github.io/daily/" />
-  <updated>2026-12-10T03:57:32Z</updated>
+  <updated>2026-12-10T03:59:04Z</updated>
   <author>
     <name>papernews98</name>
   </author>
@@ -13,27 +13,29 @@
     <title>Today in 3 — 10 Dec</title>
     <id>https://papernews98.github.io/daily/#2026-12-10-top3</id>
     <link rel="alternate" type="text/html" href="https://papernews98.github.io/daily/2026-12-10-top3.html" />
-    <updated>2026-12-10T03:57:32Z</updated>
-    <summary>Node.js patches 17 CVEs across 22, 24 and 26 · Python 3.15.3 and 3.14.11 fix a long CVE list · Meta's agent hit two-thirds of an ads-inference efficiency goal</summary>
+    <updated>2026-12-10T03:59:04Z</updated>
+    <summary>Node.js patches 17 CVEs across 22, 24 and 26 · Python 3.15.3 and 3.14.11 fix a long CVE list · Amazon and Google switch to on-screen impression counting</summary>
     <content type="html">&lt;h1&gt;Today in 3&lt;/h1&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;span class="tag"&gt;Upgrade&lt;/span&gt; &lt;strong&gt;Node.js patches 17 CVEs across 22, 24 and 26&lt;/strong&gt; — Move to 22.24.0 / 24.24.0 / 26.15.0; worst is a TLS 1.2 renegotiation client-cert auth bypass (CVSS 8.1). (&lt;a href="https://www.linuxcompatible.org/story/nodejs-security-release-dec-2026-17-cves-patched-in-v26150-v24240-and-v22240"&gt;Linux Compatible&lt;/a&gt;)&lt;/li&gt;
 &lt;li&gt;&lt;span class="tag"&gt;Upgrade&lt;/span&gt; &lt;strong&gt;Python 3.15.3 and 3.14.11 fix a long CVE list&lt;/strong&gt; — libexpat 2.11.0, cookie injection, IMAP STARTTLS bypass and a 3.14.10 hashlib FIPS regression; rerun tests after upgrading. (&lt;a href="https://www.linuxcompatible.org/story/python-3153-and-31411-ship-with-major-security-patch-list"&gt;Linux Compatible&lt;/a&gt;)&lt;/li&gt;
-&lt;li&gt;&lt;span class="tag"&gt;Read&lt;/span&gt; &lt;strong&gt;Meta&amp;#x27;s agent hit two-thirds of an ads-inference efficiency goal&lt;/strong&gt; — An orchestrator with subagents tuned serving capacity; Meta says validation, not discovery, is now the bottleneck. (&lt;a href="https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/"&gt;Meta Engineering&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Amazon and Google switch to on-screen impression counting&lt;/strong&gt; — Amazon from 1 Jan (avg -63% impressions on affected inventory), GAM/AdSense begin-to-render from 17 Feb; recheck pacing and reconciliation. (&lt;a href="https://digiday.com/media-buying/ad-tech-briefing-how-amazon-and-google-will-rewrite-the-rules-of-ad-impression-counting-in-2027/"&gt;Digiday&lt;/a&gt;)&lt;/li&gt;
 &lt;/ul&gt;</content>
   </entry>
   <entry>
     <title>Ad tech — 10 Dec</title>
     <id>https://papernews98.github.io/daily/#2026-12-10-adtech</id>
     <link rel="alternate" type="text/html" href="https://papernews98.github.io/daily/2026-12-10-adtech.html" />
-    <updated>2026-12-10T03:57:31Z</updated>
-    <summary>Quiet 24h, so this covers the last few days: Nielsen hands advertiser tools to DV, Google eyes Gemini ads, Amazon's ads MCP goes stateless.</summary>
+    <updated>2026-12-10T03:59:03Z</updated>
+    <summary>Covers the last few days: Amazon and Google cut impression counts to on-screen, Nielsen hands advertiser tools to DV, AdCP 3.3 extends agent buying.</summary>
     <content type="html">&lt;h1&gt;Ad tech&lt;/h1&gt;
-&lt;p class="tldr"&gt;&lt;em&gt;Quiet 24h, so this covers the last few days: Nielsen hands advertiser tools to DV, Google eyes Gemini ads, Amazon&amp;#x27;s ads MCP goes stateless.&lt;/em&gt;&lt;/p&gt;
+&lt;p class="tldr"&gt;&lt;em&gt;Covers the last few days: Amazon and Google cut impression counts to on-screen, Nielsen hands advertiser tools to DV, AdCP 3.3 extends agent buying.&lt;/em&gt;&lt;/p&gt;
 &lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Amazon and Google switch to on-screen impression counting&lt;/strong&gt; — Amazon Store display/video/audio counts on render from 1 Jan (avg -63%); GAM and AdSense follow 17 Feb. Expect pacing and billing discrepancies. (&lt;a href="https://digiday.com/media-buying/ad-tech-briefing-how-amazon-and-google-will-rewrite-the-rules-of-ad-impression-counting-in-2027/"&gt;Digiday&lt;/a&gt;)&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;Nielsen splits in four; DV absorbs advertiser tools&lt;/strong&gt; — Post-acquisition DV takes Nielsen ONE, Ad Intel, Marketing Cloud and Gracenote Ads; expect product and API consolidation, no effective date yet. (&lt;a href="https://ppc.land/nielsen-splits-in-four-as-doubleverify-takes-over-its-advertiser-tools/"&gt;PPC Land&lt;/a&gt;)&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;Google DeepMind hiring to put ads in Gemini app&lt;/strong&gt; — Role targets buying-intent detection across multi-turn chats; Google renamed it after press questions, so treat as a long-horizon signal. (&lt;a href="https://www.androidheadlines.com/2026/12/google-deepmind-hiring-ads-gemini-app.html"&gt;Android Headlines&lt;/a&gt;)&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;Amazon Ads MCP server adds stateless MCP 2026-07-28&lt;/strong&gt; — Optional from 8 Dec: no handshake or session header; tools and auth unchanged, older protocol versions have no end date. (&lt;a href="https://ppc.land/ai-agents-linked-to-amazon-ads-get-an-optional-upgrade-on-december-8/"&gt;PPC Land&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;AdCP 3.3 lets agents buy TV, print and OOH with programmatic&lt;/strong&gt; — Last 3.x minor (3 Dec): 269 changes; anything touching signed commercial terms deferred to an undated 4.0. (&lt;a href="https://ppc.land/adcp-3-3-lets-ai-agents-buy-tv-spots-and-print-alongside-programmatic/"&gt;PPC Land&lt;/a&gt;)&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;Philadelphia drops digital ad tax; Reddit drops ICO appeal&lt;/strong&gt; — The 7% tax won&amp;#x27;t extend to online ads, and Reddit accepts the £14.47m UK children&amp;#x27;s-data fine. (&lt;a href="https://ppc.land/salesforce-slides-11-as-reddit-drops-its-appeal-and-philadelphia-its-ad-tax/"&gt;PPC Land&lt;/a&gt;)&lt;/li&gt;
 &lt;/ul&gt;</content>
   </entry>
@@ -41,7 +43,7 @@
     <title>Agents &amp; AI dev tools — 10 Dec</title>
     <id>https://papernews98.github.io/daily/#2026-12-10-agents</id>
     <link rel="alternate" type="text/html" href="https://papernews98.github.io/daily/2026-12-10-agents.html" />
-    <updated>2026-12-10T03:57:30Z</updated>
+    <updated>2026-12-10T03:59:02Z</updated>
     <summary>Cloudflare rebuilds its audit skill around scripts, attackers weaponise OpenCode, and MCP OAuth gets another warning.</summary>
     <content type="html">&lt;h1&gt;Agents &amp;amp; AI dev tools&lt;/h1&gt;
 &lt;p class="tldr"&gt;&lt;em&gt;Cloudflare rebuilds its audit skill around scripts, attackers weaponise OpenCode, and MCP OAuth gets another warning.&lt;/em&gt;&lt;/p&gt;
@@ -58,7 +60,7 @@
     <title>Releases &amp; security — 10 Dec</title>
     <id>https://papernews98.github.io/daily/#2026-12-10-releases</id>
     <link rel="alternate" type="text/html" href="https://papernews98.github.io/daily/2026-12-10-releases.html" />
-    <updated>2026-12-10T03:57:29Z</updated>
+    <updated>2026-12-10T03:59:01Z</updated>
     <summary>Patch Node and CPython today; TypeScript 7.1 is close to stable; no notable Scala/JVM releases in the window.</summary>
     <content type="html">&lt;h1&gt;Releases &amp;amp; security&lt;/h1&gt;
 &lt;p class="tldr"&gt;&lt;em&gt;Patch Node and CPython today; TypeScript 7.1 is close to stable; no notable Scala/JVM releases in the window.&lt;/em&gt;&lt;/p&gt;
@@ -73,7 +75,7 @@
     <title>Engineering blogs — 10 Dec</title>
     <id>https://papernews98.github.io/daily/#2026-12-10-eng-blogs</id>
     <link rel="alternate" type="text/html" href="https://papernews98.github.io/daily/2026-12-10-eng-blogs.html" />
-    <updated>2026-12-10T03:57:28Z</updated>
+    <updated>2026-12-10T03:59:00Z</updated>
     <summary>Meta dominates with ads-serving agents and RAG-style user history; AWS on what Lambda really takes off your Kafka consumers.</summary>
     <content type="html">&lt;h1&gt;Engineering blogs&lt;/h1&gt;
 &lt;p class="tldr"&gt;&lt;em&gt;Meta dominates with ads-serving agents and RAG-style user history; AWS on what Lambda really takes off your Kafka consumers.&lt;/em&gt;&lt;/p&gt;
@@ -88,7 +90,7 @@
     <title>Big AI &amp; tech headlines — 10 Dec</title>
     <id>https://papernews98.github.io/daily/#2026-12-10-headlines</id>
     <link rel="alternate" type="text/html" href="https://papernews98.github.io/daily/2026-12-10-headlines.html" />
-    <updated>2026-12-10T03:57:27Z</updated>
+    <updated>2026-12-10T03:58:59Z</updated>
     <summary>Nvidia's governance troubles land in its 10-Q, Samsung buys data-centre cooling, Spotify cuts 400.</summary>
     <content type="html">&lt;h1&gt;Big AI &amp;amp; tech headlines&lt;/h1&gt;
 &lt;p class="tldr"&gt;&lt;em&gt;Nvidia&amp;#x27;s governance troubles land in its 10-Q, Samsung buys data-centre cooling, Spotify cuts 400.&lt;/em&gt;&lt;/p&gt;
