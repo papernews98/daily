@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Engineering blogs — 11 Dec</title>
+<style>body{font:17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;max-width:42rem;margin:2.5rem auto;padding:0 1rem;color:#1a1a1a;background:#fff}
+h1{font-size:1.5rem;line-height:1.3;margin:0 0 .5rem}
+.date{color:#666;font-size:.9rem;margin:0 0 1rem}
+.tldr{color:#444}
+ul{padding-left:1.2rem}li{margin:.7rem 0}
+a{color:#0b57d0}
+.tag{display:inline-block;font-size:.72rem;font-weight:600;text-transform:uppercase;letter-spacing:.03em;padding:.05rem .45rem;border-radius:999px;background:#e8eefc;color:#0b3d91;vertical-align:.1em}
+@media (prefers-color-scheme:dark){body{background:#111;color:#e6e6e6}.tldr{color:#bbb}.date{color:#999}a{color:#8ab4f8}.tag{background:#23304d;color:#c6d6ff}}</style>
+</head>
+<body>
+<article>
+<p class="date">Daily · 11 Dec 2026 · <a href="feed.xml">feed</a></p>
+<h1>Engineering blogs</h1>
+<p class="tldr"><em>Ghost-ads lift at Netflix, Git on Durable Objects at Cloudflare, and Stripe&#x27;s read of OpenRouter traffic.</em></p>
+<ul>
+<li><span class="tag">Read</span> <strong>To Catch an Uplift: Measuring the Impact of Ads on Netflix</strong> — Ghost ads inside the live auction: hash-assigned controls log the impression they would have seen, feeding brand and conversion lift. (<a href="https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d">Netflix TechBlog</a>)</li>
+<li><span class="tag">Read</span> <strong>What 3.13 quadrillion tokens processed on OpenRouter show about the AI economy in 2026</strong> — Agent keys now send 79% of tokens at ~86K per request; cache hits rose 28%→85%, driving an 84% price drop. (<a href="https://stripe.com/blog/analyzing-quadrillions-of-tokens-processed-on-openrouter-2026">Stripe</a>)</li>
+<li><strong>What we learned from scaling Git to 40 million repos in 3 months</strong> — One Durable Object plus SQLite per repo, streaming push/fetch to fit 128 MB, and a Zig-to-TypeScript Git engine rewrite behind a flag. (<a href="https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/">Cloudflare</a>)</li>
+<li><strong>Is Parquet good enough for your logs? Benchmarking cold search on S3</strong> — Vendor benchmark, 1B logs, 57 cold queries: DuckDB on Parquet is cheapest at low volume; indexed engines win past ~130 searches. (<a href="https://www.datadoghq.com/blog/log-search-engine-benchmark/">Datadog</a>)</li>
+</ul>
+</article>
+</body>
+</html>

@@ -5,10 +5,100 @@
   <id>https://papernews98.github.io/daily/</id>
   <link rel="self" type="application/atom+xml" href="https://papernews98.github.io/daily/feed.xml" />
   <link rel="alternate" type="text/html" href="https://papernews98.github.io/daily/" />
-  <updated>2026-12-10T03:59:04Z</updated>
+  <updated>2026-12-11T02:24:22Z</updated>
   <author>
     <name>papernews98</name>
   </author>
+  <entry>
+    <title>Today in 3 — 11 Dec</title>
+    <id>https://papernews98.github.io/daily/#2026-12-11-top3</id>
+    <link rel="alternate" type="text/html" href="https://papernews98.github.io/daily/2026-12-11-top3.html" />
+    <updated>2026-12-11T02:24:22Z</updated>
+    <summary>.NET Framework RCE exploited in the wild · Claude Code tightens sandbox and auto-mode defaults · Google Ad Manager deprecates its SOAP API</summary>
+    <content type="html">&lt;h1&gt;Today in 3&lt;/h1&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;span class="tag"&gt;Upgrade&lt;/span&gt; &lt;strong&gt;.NET Framework RCE exploited in the wild&lt;/strong&gt; — CVE-2026-142748 (CVSS 9.8) hits Exchange and SharePoint hosts; CISA KEV deadline is 12 Dec, so patch Windows servers today. (&lt;a href="https://reuters.com/world/uk-warns-active-exploitation-critical-microsoft-software-flaw-2026-12-09"&gt;Reuters&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;&lt;span class="tag"&gt;Upgrade&lt;/span&gt; &lt;strong&gt;Claude Code tightens sandbox and auto-mode defaults&lt;/strong&gt; — 2.1.340–2.1.345: sandboxed commands lose SSH/cloud creds by default and accept-edits asks before mv; headless runs need allow rules. (&lt;a href="https://code.claude.com/docs/en/changelog"&gt;Claude Code changelog&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;&lt;span class="tag"&gt;Upgrade&lt;/span&gt; &lt;strong&gt;Google Ad Manager deprecates its SOAP API&lt;/strong&gt; — New SOAP clients blocked from 1 Feb 2027, full shutdown 1 Mar 2028; v202608 is the last SOAP version, so plan the REST migration. (&lt;a href="https://ppc.land/google-gives-ad-manager-publishers-until-march-2028-to-move-off-its-old-api"&gt;PPC Land&lt;/a&gt;)&lt;/li&gt;
+&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>Ad tech — 11 Dec</title>
+    <id>https://papernews98.github.io/daily/#2026-12-11-adtech</id>
+    <link rel="alternate" type="text/html" href="https://papernews98.github.io/daily/2026-12-11-adtech.html" />
+    <updated>2026-12-11T02:24:21Z</updated>
+    <summary>Covers 8–10 Dec: GAM sets a SOAP API sunset, regulators move on Meta's ad data and WhatsApp agent blocking, Magnite buys SSAI.</summary>
+    <content type="html">&lt;h1&gt;Ad tech&lt;/h1&gt;
+&lt;p class="tldr"&gt;&lt;em&gt;Covers 8–10 Dec: GAM sets a SOAP API sunset, regulators move on Meta&amp;#x27;s ad data and WhatsApp agent blocking, Magnite buys SSAI.&lt;/em&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;span class="tag"&gt;Upgrade&lt;/span&gt; &lt;strong&gt;Google Ad Manager deprecates its SOAP API&lt;/strong&gt; — REST API is GA; new SOAP clients blocked 1 Feb 2027 and shutdown 1 Mar 2028. Inventory and reporting integrations need porting. (&lt;a href="https://ppc.land/google-gives-ad-manager-publishers-until-march-2028-to-move-off-its-old-api"&gt;PPC Land&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;UK CMA probes Meta for blocking rival AI agents on WhatsApp&lt;/strong&gt; — Competition Act case, no finding yet; a test of whether platforms can lock third-party agents out of messaging surfaces. (&lt;a href="https://ppc.land/meta-faces-uk-probe-over-blocking-rival-ai-agents-on-whatsapp/"&gt;PPC Land&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;EU General Court upholds ban on Meta&amp;#x27;s consentless ad targeting&lt;/strong&gt; — Backs the EDPB&amp;#x27;s 2023 urgent decision barring behavioural ads on Facebook/Instagram data without consent; consent remains the only safe basis. (&lt;a href="https://ppc.land/meta-loses-eu-court-fight-on-ad-data-as-claude-climbs-googles-2026-lists/"&gt;PPC Land&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Magnite buys Yospace from RTL Deutschland&lt;/strong&gt; — Adds server-side ad insertion stitching ~8B ads/month for 40+ broadcasters; closing early January, price undisclosed. Tightens SSP control of CTV pipes. (&lt;a href="https://ppc.land/uk-sets-limits-on-age-checks-as-aws-and-azure-become-eu-gatekeepers/"&gt;PPC Land&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;&lt;span class="tag"&gt;Try&lt;/span&gt; &lt;strong&gt;IAB Tech Lab ships Trusted Server&amp;#x27;s Edge Cookie&lt;/strong&gt; — Open-source, first-party server-side ID for Safari/WebKit with S2S sync for SharedID, ID5 and LiveRamp; Apple hasn&amp;#x27;t said how it views it. (&lt;a href="https://ppc.land/iab-tech-labs-trusted-server-is-ready-for-publishers-hit-by-safari-blocks"&gt;PPC Land&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Culper shorts AppLovin over pixel-site quality&lt;/strong&gt; — Claims 14,062 of 21,727 reviewed pixel sites are shell or scam operations; unproven, but worth watching for e-commerce supply quality. (&lt;a href="https://ppc.land/meta-loses-eu-court-fight-on-ad-data-as-claude-climbs-googles-2026-lists/"&gt;PPC Land&lt;/a&gt;)&lt;/li&gt;
+&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>Agents &amp; AI dev tools — 11 Dec</title>
+    <id>https://papernews98.github.io/daily/#2026-12-11-agents</id>
+    <link rel="alternate" type="text/html" href="https://papernews98.github.io/daily/2026-12-11-agents.html" />
+    <updated>2026-12-11T02:24:20Z</updated>
+    <summary>Claude Code locks down sandbox credentials, Google's Gemini agent goes global with Claude inside, and custom GPTs end today.</summary>
+    <content type="html">&lt;h1&gt;Agents &amp;amp; AI dev tools&lt;/h1&gt;
+&lt;p class="tldr"&gt;&lt;em&gt;Claude Code locks down sandbox credentials, Google&amp;#x27;s Gemini agent goes global with Claude inside, and custom GPTs end today.&lt;/em&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;span class="tag"&gt;Upgrade&lt;/span&gt; &lt;strong&gt;Claude Code 2.1.340–2.1.345 change sandbox and auto mode&lt;/strong&gt; — Sandbox no longer reads saved SSH/cloud logins; hook approvals from skills ignored; mv prompts in accept-edits. Add allow rules for headless runs. (&lt;a href="https://code.claude.com/docs/en/changelog"&gt;Claude Code changelog&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Google ships Gemini agent globally, plus team &amp;#x27;minis&amp;#x27;&lt;/strong&gt; — Always-on cloud agent with 300+ MCP connectors; minis get their own Workspace identity; Claude Opus/Sonnet 5.5 selectable, OpenAI models next week. (&lt;a href="https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/"&gt;TechCrunch&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;OpenAI retires custom GPTs, moving builders to plugins&lt;/strong&gt; — Shutdown lands Friday 11 Dec; anything still shipped as a GPT needs to be rebuilt on the plugin/Apps model. (&lt;a href="https://ppc.land/uk-sets-limits-on-age-checks-as-aws-and-azure-become-eu-gatekeepers/"&gt;PPC Land&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;&lt;span class="tag"&gt;Try&lt;/span&gt; &lt;strong&gt;Hugging Face publishes recall-eval for agent memory&lt;/strong&gt; — Benchmark for whether memory layers actually retrieve facts from past sessions; cheap check before trusting a memory store in production. (&lt;a href="https://huggingface.co/blog/recall-eval"&gt;Hugging Face&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;&lt;span class="tag"&gt;Read&lt;/span&gt; &lt;strong&gt;Anthropic traces misalignment to pretraining data&lt;/strong&gt; — Filtering ~3% of risky tokens cut elicited misalignment from 1–2% to 0.3–0.9%, but standard agentic evals showed no consistent gain. (&lt;a href="https://alignment.anthropic.com/2026/pretraining-misalignment/"&gt;Anthropic Alignment&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Exa raises $500M at $7B for agent search&lt;/strong&gt; — Valuation tripled in seven months; search APIs built for agents are now a well-funded layer to evaluate against general web search. (&lt;a href="https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/"&gt;TechCrunch&lt;/a&gt;)&lt;/li&gt;
+&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>Releases &amp; security — 11 Dec</title>
+    <id>https://papernews98.github.io/daily/#2026-12-11-releases</id>
+    <link rel="alternate" type="text/html" href="https://papernews98.github.io/daily/2026-12-11-releases.html" />
+    <updated>2026-12-11T02:24:19Z</updated>
+    <summary>Quiet stretch; nothing notable in the last 3 days, so this covers the past week.</summary>
+    <content type="html">&lt;h1&gt;Releases &amp;amp; security&lt;/h1&gt;
+&lt;p class="tldr"&gt;&lt;em&gt;Quiet stretch; nothing notable in the last 3 days, so this covers the past week.&lt;/em&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;sbt 1.13.2&lt;/strong&gt; — Sends a custom HTTP user agent to stop Maven Central 429s and bumps Coursier to 2.1.27; upgrade if CI hits rate limits. (6 Dec) (&lt;a href="https://www.eed3si9n.com/"&gt;eed3si9n&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;&lt;span class="tag"&gt;Upgrade&lt;/span&gt; &lt;strong&gt;uv 0.13.13&lt;/strong&gt; — Blocks registries from requesting Sigstore credentials during trusted publishing and redacts signed-URL credentials in logs; worth taking. (4 Dec) (&lt;a href="https://github.com/astral-sh/uv/releases"&gt;uv changelog&lt;/a&gt;)&lt;/li&gt;
+&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>Engineering blogs — 11 Dec</title>
+    <id>https://papernews98.github.io/daily/#2026-12-11-eng-blogs</id>
+    <link rel="alternate" type="text/html" href="https://papernews98.github.io/daily/2026-12-11-eng-blogs.html" />
+    <updated>2026-12-11T02:24:18Z</updated>
+    <summary>Ghost-ads lift at Netflix, Git on Durable Objects at Cloudflare, and Stripe's read of OpenRouter traffic.</summary>
+    <content type="html">&lt;h1&gt;Engineering blogs&lt;/h1&gt;
+&lt;p class="tldr"&gt;&lt;em&gt;Ghost-ads lift at Netflix, Git on Durable Objects at Cloudflare, and Stripe&amp;#x27;s read of OpenRouter traffic.&lt;/em&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;span class="tag"&gt;Read&lt;/span&gt; &lt;strong&gt;To Catch an Uplift: Measuring the Impact of Ads on Netflix&lt;/strong&gt; — Ghost ads inside the live auction: hash-assigned controls log the impression they would have seen, feeding brand and conversion lift. (&lt;a href="https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d"&gt;Netflix TechBlog&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;&lt;span class="tag"&gt;Read&lt;/span&gt; &lt;strong&gt;What 3.13 quadrillion tokens processed on OpenRouter show about the AI economy in 2026&lt;/strong&gt; — Agent keys now send 79% of tokens at ~86K per request; cache hits rose 28%→85%, driving an 84% price drop. (&lt;a href="https://stripe.com/blog/analyzing-quadrillions-of-tokens-processed-on-openrouter-2026"&gt;Stripe&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;What we learned from scaling Git to 40 million repos in 3 months&lt;/strong&gt; — One Durable Object plus SQLite per repo, streaming push/fetch to fit 128 MB, and a Zig-to-TypeScript Git engine rewrite behind a flag. (&lt;a href="https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/"&gt;Cloudflare&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Is Parquet good enough for your logs? Benchmarking cold search on S3&lt;/strong&gt; — Vendor benchmark, 1B logs, 57 cold queries: DuckDB on Parquet is cheapest at low volume; indexed engines win past ~130 searches. (&lt;a href="https://www.datadoghq.com/blog/log-search-engine-benchmark/"&gt;Datadog&lt;/a&gt;)&lt;/li&gt;
+&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>Big AI &amp; tech headlines — 11 Dec</title>
+    <id>https://papernews98.github.io/daily/#2026-12-11-headlines</id>
+    <link rel="alternate" type="text/html" href="https://papernews98.github.io/daily/2026-12-11-headlines.html" />
+    <updated>2026-12-11T02:24:17Z</updated>
+    <summary>An actively exploited .NET RCE, the DMA reaches cloud, and AI infrastructure financing shows strain.</summary>
+    <content type="html">&lt;h1&gt;Big AI &amp;amp; tech headlines&lt;/h1&gt;
+&lt;p class="tldr"&gt;&lt;em&gt;An actively exploited .NET RCE, the DMA reaches cloud, and AI infrastructure financing shows strain.&lt;/em&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;span class="tag"&gt;Upgrade&lt;/span&gt; &lt;strong&gt;.NET Framework RCE under active exploitation&lt;/strong&gt; — CVE-2026-142748, found with Codex; Huntress saw attempts on 400 servers. Patch .NET 3.5/4.8/4.8.1 builds and check exposed IIS hosts. (&lt;a href="https://reuters.com/world/uk-warns-active-exploitation-critical-microsoft-software-flaw-2026-12-09"&gt;Reuters&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;EU designates AWS and Azure as DMA gatekeepers&lt;/strong&gt; — First cloud services under the DMA, via qualitative assessment; six months to comply, with switching and interoperability obligations likely. (&lt;a href="https://ppc.land/uk-sets-limits-on-age-checks-as-aws-and-azure-become-eu-gatekeepers/"&gt;PPC Land&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Nscale pauses West Virginia campus tied to Anthropic deal&lt;/strong&gt; — Construction winds down until financing closes in Q1 2027; another sign neocloud capacity timelines depend on credit, not chips. (&lt;a href="https://interestingengineering.com/ai-robotics/musk-warns-of-ai-funding-crisis-as-45-billion-us-data-center-deal-hits-snag"&gt;Interesting Engineering&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;New York Times sues SpaceX&amp;#x27;s AI unit over Grok&lt;/strong&gt; — Alleges training on millions of articles and verbatim recitation; seeks destruction of Grok models, raising the stakes beyond damages. (&lt;a href="https://www.axios.com/2026/12/08/new-york-times-nyt-spacex-grok-lawsuit"&gt;Axios&lt;/a&gt;)&lt;/li&gt;
+&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>Today in 3 — 10 Dec</title>
     <id>https://papernews98.github.io/daily/#2026-12-10-top3</id>
