@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="color-scheme" content="light dark">
+<title>Week in review — 11 Dec</title>
+<meta name="description" content="">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="icon" type="image/png" href="../assets/icon.png">
+<link rel="apple-touch-icon" href="../assets/icon.png">
+<link rel="alternate" type="application/atom+xml" title="Daily" href="../feed.xml">
+</head>
+<body>
+<header class="masthead"><a class="brand" href="../index.html">Daily</a><a class="feedlink" href="../feed.xml">RSS</a></header>
+<main>
+<p class="crumb"><a href="../issues/2026-12-11.html#week">Friday, 11 December 2026</a></p><section id="week" style="--accent:#4338ca"><h1 class="sec-title">Week in review</h1><ul class="items"><li class="item"><p class="hl">Amazon and Google switch to on-screen impression counting</p><p class="why">Amazon from 1 Jan, Google from 17 Feb; expect fewer counted impressions and recheck pacing. <a class="src" href="https://digiday.com/media-buying/ad-tech-briefing-how-amazon-and-google-will-rewrite-the-rules-of-ad-impression-counting-in-2027/">Digiday&nbsp;↗</a></p></li><li class="item"><p class="hl">Node.js patches 17 CVEs across 22, 24 and 26</p><p class="why">Move to 22.24.0 / 24.24.0 / 26.15.0; worst is a TLS client-cert auth bypass. <a class="src" href="https://www.linuxcompatible.org/story/nodejs-security-release-dec-2026-17-cves-patched-in-v26150-v24240-and-v22240">Linux Compatible&nbsp;↗</a></p></li><li class="item"><p class="hl">orjson has five unpatched memory and parser flaws</p><p class="why">No fix, no maintainer response; switch libraries for untrusted input. <a class="src" href="https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html">The Hacker News&nbsp;↗</a></p></li><li class="item"><p class="hl">Google Ad Manager deprecates its SOAP API</p><p class="why">Shutdown 1 Mar 2028; REST is GA now. <a class="src" href="https://ppc.land/google-gives-ad-manager-publishers-until-march-2028-to-move-off-its-old-api">PPC Land&nbsp;↗</a></p></li><li class="item"><p class="hl">Gemini agent goes global with OpenAI and Anthropic models</p><p class="why">Google&#x27;s agent becomes a multi-vendor runtime with 300+ MCP connectors. <a class="src" href="https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/">TechCrunch&nbsp;↗</a></p></li></ul><p class="group">Weekend project</p><div class="idea"><p class="idea-name">Impression Shift</p><p class="pitch">Forecast what on-screen counting does to your delivery and billing before 1 January.</p><dl><dt>Why now</dt><dd>Amazon moves to on-screen counting on 1 Jan, Google on 17 Feb, and GAM&#x27;s SOAP retirement forces a reporting rebuild anyway. <a class="src" href="https://digiday.com/media-buying/ad-tech-briefing-how-amazon-and-google-will-rewrite-the-rules-of-ad-impression-counting-in-2027/">source&nbsp;↗</a></dd><dt>What it does</dt><dd>Pull delivery from the GAM REST API and a DSP log export, re-count impressions under served, begin-to-render and viewable rules, and show per-line impression, pacing and spend deltas. Expose it as an MCP server for buying agents.</dd><dt>Stack</dt><dd>Python and DuckDB over Parquet, TypeScript MCP server and web view.</dd><dt>First hour</dt><dd>Export a week of a test network&#x27;s GAM report with viewability columns and write the three counting rules as DuckDB queries.</dd><dt>Weekend plan</dt><dd>Sat: ingestion, counting rules and per-line deltas. Sun: January pacing forecast, MCP tools (deltas_by_line, at_risk_lines) and a one-page view. Done when an agent names the five lines most likely to under-deliver, with checkable numbers.</dd></dl></div></section>
+</main>
+<footer class="foot"><a href="../index.html">Latest</a> · <a href="../feed.xml">RSS feed</a></footer>
+</body>
+</html>
