@@ -149,9 +149,44 @@ def validate(name, d):
             fail(f"{name}/{slug}: needs at least one group of items")
 
 
+def story_key(it):
+    """Same story = same article URL (or same headline when the URL is just a site root)."""
+    url = re.sub(r"[?#].*$", "", it["url"]).rstrip("/").lower()
+    if url.count("/") <= 2:  # e.g. https://www.moneycontrol.com
+        return "h:" + re.sub(r"\W+", " ", it["headline"]).strip().lower()
+    return "u:" + re.sub(r"^https?://(www\.)?", "", url)
+
+
 def sections_of(day):
+    """Sections in display order, with each story shown once: a story in Today in 3
+    is dropped from its own section, and a story is never repeated in a later
+    section. Week in review is a recap and keeps its picks, minus today's top 3."""
     by = {s["slug"]: s for s in day.get("sections", [])}
-    return [by[k] for k in ORDER if k in by]
+    shown, out = set(), []
+    for k in ORDER:
+        if k not in by:
+            continue
+        s = by[k]
+        if k == "top3":
+            shown.update(story_key(i) for g in s.get("groups", []) for i in g["items"])
+            out.append(s)
+            continue
+        groups = []
+        for g in s.get("groups", []):
+            items, mine = [], set()
+            for it in g["items"]:
+                key = story_key(it)
+                if key in shown:
+                    continue
+                items.append(it)
+                mine.add(key)
+            if k != "week":
+                shown.update(mine)
+            if items:
+                groups.append({**g, "items": items})
+        if groups or s.get("table") or s.get("idea"):
+            out.append({**s, "groups": groups})
+    return out
 
 
 def nice_date(iso, short=False):
