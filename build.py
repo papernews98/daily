@@ -37,6 +37,8 @@ Data file schema (one file per IST date):
         "pitch": "One-line pitch.",
         "why_now": "The story that makes it possible.",
         "why_now_url": "https://...",         # optional
+        "who": "The specific people who would use it.",
+        "gap": "What exists today and why this is still needed.",
         "what": "MVP scope in 2-3 lines.",
         "stack": "Suggested stack.",
         "first_hour": "First thing to do.",   # build
@@ -77,7 +79,8 @@ SECTIONS = {
 ORDER = list(SECTIONS)
 MAIN = ["india", "adtech", "agents", "reads", "releases", "headlines"]
 TAGS = {"upgrade": "Upgrade", "try": "Try", "read": "Read"}
-IDEA_FIELDS = [("why_now", "Why now"), ("what", "MVP"), ("stack", "Stack"),
+IDEA_FIELDS = [("why_now", "Why now"), ("who", "Who it's for"), ("gap", "Why not existing tools"),
+               ("what", "MVP"), ("stack", "Stack"),
                ("first_hour", "First hour"), ("saturday", "Saturday"),
                ("sunday", "Sunday"), ("done_when", "Done when")]
 
