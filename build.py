@@ -25,7 +25,7 @@ Data file schema (one file per IST date):
               "tag": "upgrade",               # optional: upgrade | try | read
               "headline": "Short plain headline",
               "summary": "What happened, in one or two factual sentences.",
-              "why": "Why it matters or what to do, in one sentence.",   # optional
+              "why": "Why it matters or what to do, in one sentence.",   # required except markets/week
               "source": "Digiday",
               "url": "https://..."
             }
@@ -61,6 +61,7 @@ CFG = json.loads((ROOT / "site.json").read_text())
 BASE = CFG["base_url"].rstrip("/")
 TITLE = CFG.get("title", "Daily")
 KEEP_DAYS = 14
+STRICT_FROM = "2026-12-12"  # issues from this date must give every story a summary and a why
 
 # Display order. top3 is the dark band, markets sits in the side column,
 # build/week are the closing band; everything else is the main column.
@@ -134,6 +135,9 @@ def validate(name, d):
                         fail(f"{name}/{slug}: item missing {k!r}: {it}")
                 if not (str(it.get("summary", "")).strip() or str(it.get("why", "")).strip()):
                     fail(f"{name}/{slug}: item needs 'summary' (and usually 'why'): {it['headline']}")
+                if (d["date"] >= STRICT_FROM and slug not in ("markets", "week")
+                        and not (str(it.get("summary", "")).strip() and str(it.get("why", "")).strip())):
+                    fail(f"{name}/{slug}: item needs both 'summary' and 'why': {it['headline']}")
                 if not it["url"].startswith(("http://", "https://")):
                     fail(f"{name}/{slug}: bad url {it['url']!r}")
                 if it.get("tag") and it["tag"] not in TAGS:
