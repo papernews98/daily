@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "generated_at": "2026-12-11T03:31:14Z",
+  "generated_at": "2026-12-11T03:31:59Z",
   "sections": [
     {
       "slug": "top3",
@@ -8,18 +8,10 @@
         {
           "items": [
             {
-              "headline": "Sensex, Nifty snap four-day run as IT reverses",
-              "summary": "Nifty 50 fell 0.94% to 25,719.45 and Sensex 0.80% to 83,839.77 on Thursday after the US Fed's hawkish 25 bp hike. Nifty IT dropped 1.85%, with HCLTech down 3% and Infosys 2%.",
-              "why": "Profit-taking after Nifty IT's 8.8% run from 3 to 9 December; rate-sensitive FII flows are the swing factor now.",
-              "source": "The Library (NSE/BSE data)",
-              "url": "https://thelibraryestate.com/india-markets-closing-report-sensex-and-nifty-snap-four-day-gain-as-it-and-reliance-drag-after-hawkish-fed-hike-dec-10-2026/"
-            },
-            {
-              "headline": "Google opens Gemini agent to every business, adds minis",
-              "summary": "On 9 December Google made its Gemini agent generally available worldwide across web, mobile, CLI, Workspace and Slack, with MCP and connectors to Jira, Salesforce, ServiceNow and M365. 'Minis' (personal and team agents with their own Workspace accounts) enter preview; admins can pick Claude Opus 5.5 and Sonnet 5.5.",
-              "why": "Agents get identities, owners and a registry by default; that is the governance template enterprises will copy.",
-              "source": "Google Blog",
-              "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/"
+              "headline": "Supreme Court sends election-commissioner law to five judges",
+              "summary": "On 8 December the Court refused to recall its referral of challenges to the 2023 CEC and Election Commissioners appointment law, which replaced the Chief Justice on the selection panel with a PM-nominated minister. A five-judge Constitution Bench will hear the merits from 19 January 2027.",
+              "source": "Organiser",
+              "url": "https://organiser.org/2026/12/10/431760/bharat/delhi/let-us-move-on-decide-the-larger-issue-sc-rejects-pleas-to-recall-order-referring-cec-case-to-constitutional-bench/"
             },
             {
               "tag": "upgrade",
@@ -28,6 +20,34 @@
               "why": "Patch every IIS/.NET Framework host today; ASP.NET Core is not affected. Found with OpenAI's Codex, a sign of AI-speed bug discovery.",
               "source": "Akamai Security Research",
               "url": "https://www.akamai.com/blog/security-research/cve-2026-142748-unauthenticated-rce-nemesiis"
+            },
+            {
+              "headline": "Google opens Gemini agent to every business, adds minis",
+              "summary": "On 9 December Google made its Gemini agent generally available worldwide across web, mobile, CLI, Workspace and Slack, with MCP and connectors to Jira, Salesforce, ServiceNow and M365. 'Minis' (personal and team agents with their own Workspace accounts) enter preview; admins can pick Claude Opus 5.5 and Sonnet 5.5.",
+              "why": "Agents get identities, owners and a registry by default; that is the governance template enterprises will copy.",
+              "source": "Google Blog",
+              "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "india",
+      "groups": [
+        {
+          "items": [
+            {
+              "headline": "Supreme Court sends election-commissioner law to five judges",
+              "summary": "On 8 December the Court refused to recall its referral of challenges to the 2023 CEC and Election Commissioners appointment law, which replaced the Chief Justice on the selection panel with a PM-nominated minister. A five-judge Constitution Bench will hear the merits from 19 January 2027.",
+              "source": "Organiser",
+              "url": "https://organiser.org/2026/12/10/431760/bharat/delhi/let-us-move-on-decide-the-larger-issue-sc-rejects-pleas-to-recall-order-referring-cec-case-to-constitutional-bench/"
+            },
+            {
+              "headline": "Cabinet approves Rs 30,000 crore Northeast package",
+              "summary": "The Union Cabinet on 9 December approved continuing Northeast development schemes, including PM-DevINE 2.0, for FY27 to FY31: Rs 20,000 crore now, including about Rs 10,000 crore of committed liabilities, and up to Rs 10,000 crore more in year three.",
+              "source": "Asianet Newsable (ANI)",
+              "url": "https://newsable.asianetnews.com/india/union-cabinet-approves-30-000-crore-boost-for-north-east-development-articleshow-wk8blpl"
             }
           ]
         }
