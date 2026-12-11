@@ -1,0 +1,227 @@
+{
+ "date": "2026-12-11",
+ "generated_at": "2026-12-11T02:24:22Z",
+ "sections": [
+  {
+   "slug": "top3",
+   "groups": [
+    {
+     "items": [
+      {
+       "tag": "upgrade",
+       "headline": ".NET Framework RCE exploited in the wild",
+       "why": "CVE-2026-142748 (CVSS 9.8) hits Exchange and SharePoint hosts; CISA KEV deadline is 12 Dec, so patch Windows servers today.",
+       "source": "Reuters",
+       "url": "https://reuters.com/world/uk-warns-active-exploitation-critical-microsoft-software-flaw-2026-12-09"
+      },
+      {
+       "tag": "upgrade",
+       "headline": "Claude Code tightens sandbox and auto-mode defaults",
+       "why": "2.1.340–2.1.345: sandboxed commands lose SSH/cloud creds by default and accept-edits asks before mv; headless runs need allow rules.",
+       "source": "Claude Code changelog",
+       "url": "https://code.claude.com/docs/en/changelog"
+      },
+      {
+       "tag": "upgrade",
+       "headline": "Google Ad Manager deprecates its SOAP API",
+       "why": "New SOAP clients blocked from 1 Feb 2027, full shutdown 1 Mar 2028; v202608 is the last SOAP version, so plan the REST migration.",
+       "source": "PPC Land",
+       "url": "https://ppc.land/google-gives-ad-manager-publishers-until-march-2028-to-move-off-its-old-api"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "adtech",
+   "take": "Covers 8–10 Dec: GAM sets a SOAP API sunset, regulators move on Meta's ad data and WhatsApp agent blocking, Magnite buys SSAI.",
+   "groups": [
+    {
+     "items": [
+      {
+       "tag": "upgrade",
+       "headline": "Google Ad Manager deprecates its SOAP API",
+       "why": "REST API is GA; new SOAP clients blocked 1 Feb 2027 and shutdown 1 Mar 2028. Inventory and reporting integrations need porting.",
+       "source": "PPC Land",
+       "url": "https://ppc.land/google-gives-ad-manager-publishers-until-march-2028-to-move-off-its-old-api"
+      },
+      {
+       "headline": "UK CMA probes Meta for blocking rival AI agents on WhatsApp",
+       "why": "Competition Act case, no finding yet; a test of whether platforms can lock third-party agents out of messaging surfaces.",
+       "source": "PPC Land",
+       "url": "https://ppc.land/meta-faces-uk-probe-over-blocking-rival-ai-agents-on-whatsapp/"
+      },
+      {
+       "headline": "EU General Court upholds ban on Meta's consentless ad targeting",
+       "why": "Backs the EDPB's 2023 urgent decision barring behavioural ads on Facebook/Instagram data without consent; consent remains the only safe basis.",
+       "source": "PPC Land",
+       "url": "https://ppc.land/meta-loses-eu-court-fight-on-ad-data-as-claude-climbs-googles-2026-lists/"
+      },
+      {
+       "headline": "Magnite buys Yospace from RTL Deutschland",
+       "why": "Adds server-side ad insertion stitching ~8B ads/month for 40+ broadcasters; closing early January, price undisclosed. Tightens SSP control of CTV pipes.",
+       "source": "PPC Land",
+       "url": "https://ppc.land/uk-sets-limits-on-age-checks-as-aws-and-azure-become-eu-gatekeepers/"
+      },
+      {
+       "tag": "try",
+       "headline": "IAB Tech Lab ships Trusted Server's Edge Cookie",
+       "why": "Open-source, first-party server-side ID for Safari/WebKit with S2S sync for SharedID, ID5 and LiveRamp; Apple hasn't said how it views it.",
+       "source": "PPC Land",
+       "url": "https://ppc.land/iab-tech-labs-trusted-server-is-ready-for-publishers-hit-by-safari-blocks"
+      },
+      {
+       "headline": "Culper shorts AppLovin over pixel-site quality",
+       "why": "Claims 14,062 of 21,727 reviewed pixel sites are shell or scam operations; unproven, but worth watching for e-commerce supply quality.",
+       "source": "PPC Land",
+       "url": "https://ppc.land/meta-loses-eu-court-fight-on-ad-data-as-claude-climbs-googles-2026-lists/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "agents",
+   "take": "Claude Code locks down sandbox credentials, Google's Gemini agent goes global with Claude inside, and custom GPTs end today.",
+   "groups": [
+    {
+     "items": [
+      {
+       "tag": "upgrade",
+       "headline": "Claude Code 2.1.340–2.1.345 change sandbox and auto mode",
+       "why": "Sandbox no longer reads saved SSH/cloud logins; hook approvals from skills ignored; mv prompts in accept-edits. Add allow rules for headless runs.",
+       "source": "Claude Code changelog",
+       "url": "https://code.claude.com/docs/en/changelog"
+      },
+      {
+       "headline": "Google ships Gemini agent globally, plus team 'minis'",
+       "why": "Always-on cloud agent with 300+ MCP connectors; minis get their own Workspace identity; Claude Opus/Sonnet 5.5 selectable, OpenAI models next week.",
+       "source": "TechCrunch",
+       "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/"
+      },
+      {
+       "headline": "OpenAI retires custom GPTs, moving builders to plugins",
+       "why": "Shutdown lands Friday 11 Dec; anything still shipped as a GPT needs to be rebuilt on the plugin/Apps model.",
+       "source": "PPC Land",
+       "url": "https://ppc.land/uk-sets-limits-on-age-checks-as-aws-and-azure-become-eu-gatekeepers/"
+      },
+      {
+       "tag": "try",
+       "headline": "Hugging Face publishes recall-eval for agent memory",
+       "why": "Benchmark for whether memory layers actually retrieve facts from past sessions; cheap check before trusting a memory store in production.",
+       "source": "Hugging Face",
+       "url": "https://huggingface.co/blog/recall-eval"
+      },
+      {
+       "tag": "read",
+       "headline": "Anthropic traces misalignment to pretraining data",
+       "why": "Filtering ~3% of risky tokens cut elicited misalignment from 1–2% to 0.3–0.9%, but standard agentic evals showed no consistent gain.",
+       "source": "Anthropic Alignment",
+       "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/"
+      },
+      {
+       "headline": "Exa raises $500M at $7B for agent search",
+       "why": "Valuation tripled in seven months; search APIs built for agents are now a well-funded layer to evaluate against general web search.",
+       "source": "TechCrunch",
+       "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "releases",
+   "take": "Quiet stretch; nothing notable in the last 3 days, so this covers the past week.",
+   "groups": [
+    {
+     "items": [
+      {
+       "headline": "sbt 1.13.2",
+       "why": "Sends a custom HTTP user agent to stop Maven Central 429s and bumps Coursier to 2.1.27; upgrade if CI hits rate limits. (6 Dec)",
+       "source": "eed3si9n",
+       "url": "https://www.eed3si9n.com/"
+      },
+      {
+       "tag": "upgrade",
+       "headline": "uv 0.13.13",
+       "why": "Blocks registries from requesting Sigstore credentials during trusted publishing and redacts signed-URL credentials in logs; worth taking. (4 Dec)",
+       "source": "uv changelog",
+       "url": "https://github.com/astral-sh/uv/releases"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "reads",
+   "take": "Ghost-ads lift at Netflix, Git on Durable Objects at Cloudflare, and Stripe's read of OpenRouter traffic.",
+   "groups": [
+    {
+     "items": [
+      {
+       "tag": "read",
+       "headline": "To Catch an Uplift: Measuring the Impact of Ads on Netflix",
+       "why": "Ghost ads inside the live auction: hash-assigned controls log the impression they would have seen, feeding brand and conversion lift.",
+       "source": "Netflix TechBlog",
+       "url": "https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d"
+      },
+      {
+       "tag": "read",
+       "headline": "What 3.13 quadrillion tokens processed on OpenRouter show about the AI economy in 2026",
+       "why": "Agent keys now send 79% of tokens at ~86K per request; cache hits rose 28%→85%, driving an 84% price drop.",
+       "source": "Stripe",
+       "url": "https://stripe.com/blog/analyzing-quadrillions-of-tokens-processed-on-openrouter-2026"
+      },
+      {
+       "headline": "What we learned from scaling Git to 40 million repos in 3 months",
+       "why": "One Durable Object plus SQLite per repo, streaming push/fetch to fit 128 MB, and a Zig-to-TypeScript Git engine rewrite behind a flag.",
+       "source": "Cloudflare",
+       "url": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/"
+      },
+      {
+       "headline": "Is Parquet good enough for your logs? Benchmarking cold search on S3",
+       "why": "Vendor benchmark, 1B logs, 57 cold queries: DuckDB on Parquet is cheapest at low volume; indexed engines win past ~130 searches.",
+       "source": "Datadog",
+       "url": "https://www.datadoghq.com/blog/log-search-engine-benchmark/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "headlines",
+   "take": "An actively exploited .NET RCE, the DMA reaches cloud, and AI infrastructure financing shows strain.",
+   "groups": [
+    {
+     "items": [
+      {
+       "tag": "upgrade",
+       "headline": ".NET Framework RCE under active exploitation",
+       "why": "CVE-2026-142748, found with Codex; Huntress saw attempts on 400 servers. Patch .NET 3.5/4.8/4.8.1 builds and check exposed IIS hosts.",
+       "source": "Reuters",
+       "url": "https://reuters.com/world/uk-warns-active-exploitation-critical-microsoft-software-flaw-2026-12-09"
+      },
+      {
+       "headline": "EU designates AWS and Azure as DMA gatekeepers",
+       "why": "First cloud services under the DMA, via qualitative assessment; six months to comply, with switching and interoperability obligations likely.",
+       "source": "PPC Land",
+       "url": "https://ppc.land/uk-sets-limits-on-age-checks-as-aws-and-azure-become-eu-gatekeepers/"
+      },
+      {
+       "headline": "Nscale pauses West Virginia campus tied to Anthropic deal",
+       "why": "Construction winds down until financing closes in Q1 2027; another sign neocloud capacity timelines depend on credit, not chips.",
+       "source": "Interesting Engineering",
+       "url": "https://interestingengineering.com/ai-robotics/musk-warns-of-ai-funding-crisis-as-45-billion-us-data-center-deal-hits-snag"
+      },
+      {
+       "headline": "New York Times sues SpaceX's AI unit over Grok",
+       "why": "Alleges training on millions of articles and verbatim recitation; seeks destruction of Grok models, raising the stakes beyond damages.",
+       "source": "Axios",
+       "url": "https://www.axios.com/2026/12/08/new-york-times-nyt-spacex-grok-lawsuit"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
