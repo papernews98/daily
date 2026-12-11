@@ -59,12 +59,12 @@ KEEP_DAYS = 14
 # slug: (title, accent colour)
 SECTIONS = {
     "top3": ("Today in 3", "#b45309"),
+    "india": ("India", "#c2410c"),
+    "markets": ("Markets", "#15803d"),
     "adtech": ("Ad tech", "#7c3aed"),
     "agents": ("Agents & dev tools", "#0f766e"),
     "releases": ("Releases & security", "#be123c"),
     "reads": ("Worth reading", "#1d4ed8"),
-    "markets": ("Markets", "#15803d"),
-    "india": ("India", "#c2410c"),
     "headlines": ("Headlines", "#475569"),
     "build": ("Build this", "#a21caf"),
     "week": ("Week in review", "#4338ca"),
